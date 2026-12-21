@@ -2,6 +2,7 @@ import Wallpaper from "../models/wallpaperModel.js";
 
 export const wallpapers = async (req, res) => {
   try {
+
     const wallpaper = await Wallpaper.find();
 
     return res.status(200).json({
