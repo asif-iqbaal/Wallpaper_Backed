@@ -21,9 +21,7 @@ const UserSchema = new mongoose.Schema({
         lowercase : true,
     },
     googleId : {
-        type : String,
-        required : true,
-        unique : true,
+        type: String,
     },
     avatar : {
         type : String,
