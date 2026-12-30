@@ -6,6 +6,7 @@ import authRoutes from "./routes/authRoute.js";
 import { userMiddleWare } from "./middleware/userMiddleware.js";
 import downloadRoutes from "./routes/downloadRoute.js";
 import wallpaperRoutes from "./routes/wallpapersRoute.js";
+import aiRoute from "./routes/aiRoute.js"
 
 const app = express();
 
@@ -29,6 +30,7 @@ app.use(express.json());
 app.use("/api/wallpapers", wallpaperRoutes);
 app.use("/api/auth", authRoutes);
 app.use("/api", downloadRoutes);
+app.use("/api/ai/", aiRoute);
 
 app.get("/", (req, res) => {
   res.status(200).json({
